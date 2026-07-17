@@ -78,6 +78,8 @@
 
 ## VII. Legislación electoral local (32 entidades federativas)
 
+> Ver `Marco-Normativo-Electoral-Michoacan.md` para el desarrollo completo del derecho vigente en Michoacán de Ocampo (Código Electoral, Ley de Justicia Electoral, Ley de Participación Ciudadana, reforma judicial local y cronología de la elección de personas juzgadoras).
+
 - Constituciones locales (capítulo electoral).
 - Leyes o Códigos Electorales estatales (organización de OPLEs y procesos locales).
 - Leyes locales de partidos políticos y de medios de impugnación (donde existan de forma separada).

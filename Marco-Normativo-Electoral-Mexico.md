@@ -69,6 +69,8 @@
 
 ## VI. Jurisprudencia y criterios jurisdiccionales
 
+> Ver `Sistema-Justicia-Electoral-Mexico.md` para el desarrollo completo de cómo se articula el sistema de justicia electoral (control abstracto vs. concreto, cadena impugnativa, jurisprudencia obligatoria) y su entrelace con los tribunales electorales estatales, con Michoacán como caso de estudio.
+
 - Jurisprudencia y tesis del TEPJF (Sala Superior y 5 Salas Regionales).
 - **Sistema de nulidades en materia electoral**: construcción jurisprudencial (causa abstracta/violación a principios constitucionales) más causales legales expresas — tema central de varios de los documentos ya reunidos en esta carpeta (Carpizo, IFE/INE 2012, CCJE 2018, IEEM 2016).
 - Jurisprudencia de la SCJN vía acciones de inconstitucionalidad y controversias constitucionales en materia electoral.
